@@ -1,0 +1,9 @@
+# Project-specific overrides
+project:
+  name: ml_accelerator
+  rtl_dir: ../ml_accelerator/rtl
+  top_module: pe
+
+defaults:
+  clock_period: 2.2
+  max_jobs: 2

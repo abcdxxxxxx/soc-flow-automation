@@ -1,0 +1,20 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: sta.tcl, 6 set_input_delay relative to a clock defined on the same port/pin not allowed.
+wns 0.00
+tns 0.00
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power
+----------------------------------------------------------------
+Sequential             2.39e-04   9.44e-06   3.80e-06   2.52e-04  40.4%
+Combinational          2.47e-04   9.78e-05   2.77e-05   3.72e-04  59.6%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  4.86e-04   1.07e-04   3.15e-05   6.25e-04 100.0%
+                          77.8%      17.2%       5.0%
+Saving command history

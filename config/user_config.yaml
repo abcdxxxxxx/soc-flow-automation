@@ -1,0 +1,5 @@
+# User-specific overrides
+user:
+  name: rajnidhi
+  work_dir: /tmp/soc_flow
+  job_slots: 2

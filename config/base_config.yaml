@@ -1,0 +1,21 @@
+# Base configuration — tool paths and defaults
+tools:
+  yosys: yosys
+  sta: sta
+  verilator: verilator
+  clang: clang
+
+pdk:
+  name: nangate45
+  liberty: scripts/nangate45.lib
+
+defaults:
+  clock_period: 2.2
+  top_module: pe
+  max_jobs: 4
+
+flow_steps:
+  - lint
+  - synth
+  - sta
+  - power

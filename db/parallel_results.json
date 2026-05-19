@@ -1,0 +1,40 @@
+{
+  "sequential_time": 0.7823262214660645,
+  "parallel_time": 0.38679003715515137,
+  "speedup": 2.0226121314294696,
+  "reduction_pct": 50.5589833828765,
+  "corners": [
+    {
+      "job_id": "f2064c36",
+      "period": 2.0,
+      "freq_MHz": 500,
+      "wns": -0.16,
+      "time": 0.30541086196899414,
+      "status": "PASS"
+    },
+    {
+      "job_id": "216fd116",
+      "period": 2.2,
+      "freq_MHz": 455,
+      "wns": 0.0,
+      "time": 0.2875831127166748,
+      "status": "PASS"
+    },
+    {
+      "job_id": "920e6c90",
+      "period": 2.5,
+      "freq_MHz": 400,
+      "wns": 0.0,
+      "time": 0.2800893783569336,
+      "status": "PASS"
+    },
+    {
+      "job_id": "e3892b97",
+      "period": 3.0,
+      "freq_MHz": 333,
+      "wns": 0.0,
+      "time": 0.29982948303222656,
+      "status": "PASS"
+    }
+  ]
+}
